@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="yandex-verification" content="9c611255d7191056" />
+    <title>Бродячие псы</title>
+    <style>
+        body{
+            font-family: 'Segoe UI', 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #e61c1c, #7f19d3dc);
+            color: white;   
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5%;
+        }
+        #main {
+          border-radius: 5%;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+          margin: 20px auto;
+          width: 25%;
+          height: auto;
+          overflow: hidden;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+        
+        #main img {
+          width: 100%;
+          height: auto;
+          display: block;
+          object-fit: cover;
+          border-radius: 5%;
+        }
+
+        nav{
+            background: linear-gradient(135deg, #e61c1c, #7f19d3dc);
+        }
+        .navbar {
+            display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 20px 50px;
+          background-color: rgba(0, 0, 0, 0.8);
+          font-weight: bold;
+          box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .logo {
+          font-size: 24px;
+          letter-spacing: 1px;
+        }
+
+        .nav-links {
+          list-style: none;
+          display: flex;
+          gap: 30px;
+        }
+
+        .nav-links li a {
+          text-decoration: none;
+          color: white;
+          font-weight: bold;
+          transition: color 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+          color: #00ffff;
+        }
+        .footer {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 20px 50px;
+          background: linear-gradient(135deg, #e61c1c, #7f19d3dc);
+          font-weight: bold;
+          box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.5);
+          color: white;          
+        }
+
+        .footer-logo {
+          font-size: 20px;
+          letter-spacing: 1px;
+        }
+
+        .footer-links {
+          list-style: none;
+          display: flex;
+          gap: 30px;
+        }
+
+        .footer-links li a {
+          text-decoration: none;
+          color: white;
+          font-weight: bold;
+          transition: color 0.3s ease;
+        }
+
+        .footer-links li a:hover {
+          color: #00ffff;
+        }
+        .Div1, .Div2, .Div3, .Div4, .Div5 {
+          background: linear-gradient(135deg, #2ecc71, #f1c40f); /* зелёный → жёлтый */
+          padding: 20px;
+          margin: 20px;
+          border-radius: 12px;
+          color: #ffffff;
+          font-weight: bold;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+/* 📱 Телефоны (до 768px) */
+@media (max-width: 768px) {
+  .navbar, .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px 20px;
+  }
+
+  .nav-links, .footer-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .logo, .footer-logo {
+    font-size: 20px;
+  }
+
+  #main {
+    width: 90%;
+  }
+
+  .Div1, .Div2, .Div3, .Div4, .Div5 {
+    margin: 10px;
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* 💻 Планшеты (от 769px до 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .navbar, .footer {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px 30px;
+  }
+
+  .nav-links, .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  #main {
+    width: 60%;
+  }
+
+  .Div1, .Div2, .Div3, .Div4, .Div5 {
+    margin: 15px 20px;
+    padding: 20px;
+    font-size: 17px;
+  }
+}
+
+/* 📺 Телевизоры / широкие экраны (от 1200px) */
+@media (min-width: 1200px) {
+  body {
+    font-size: 18px;
+  }
+
+  #main {
+    width: 25%;
+  }
+
+  .Div1, .Div2, .Div3, .Div4, .Div5 {
+    max-width: 80%;
+    margin: 30px auto;
+  }
+}
+
+        </style>
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">Anime Characters</div>
+    <ul class="nav-links">
+    <li><a href="#">Главная</a></li>
+    <li><a href="#">Персонажи</a></li>
+    <li><a href="#">Галерея</a></li>
+    <li><a href="#">Контакты</a></li>
+    </ul>
+    </nav>
+   
+    <img src="https://avatars.mds.yandex.net/i?id=30aebfd1214b3318be7781950b644b06_l-6458590-images-thumbs&n=13&n=27&w=216&h=288" alt="" id="main">
+    <div class="Div1">
+    <h1>Бродячие псы</h1>
+    <p>Бродячие псы (англ. Bungo Stray Dogs, яп. 文豪ストレイドッグス) — японская манга, написанная и проиллюстрированная Кафкой Асагири и Сумиира Идзуми. Манга публикуется в журнале Young Ace с 2012 года и была адаптирована в аниме-сериал, который вышел в 2016 году.</p>
+    <p>Сюжет рассказывает о группе детективов, обладающих сверхъестественными способностями, которые расследуют преступления в городе, полном таинственных существ и опасных организаций. Главный герой, Ацуши Накаджима, присоединяется к агентству после того, как обнаруживает свои собственные способности.</p>
+    <p>Аниме получило положительные отзывы за свою уникальную концепцию, интересных персонажей и захватывающий сюжет. Оно сочетает в себе элементы детектива, экшена и драмы, а также включает в себя множество отсылок к японской литературе и культуре.</p>
+    </div>
+    
+    <div class="Div2">
+    <h2>Персонажи</h2>
+    <strong>Ацуши Накаджима</strong> — главный герой, обладающий способностью превращаться в тигра. Он сирота, который ищет свое место в мире.</p>
+    <p><strong>Дазай Осаму</strong> — детектив с темной и загадочной личностью. Он обладает способностью, позволяющей ему отменять способности других людей.</p>
+    <p><strong>Кундзи Мацумото</strong> — член агентства, обладающий способностью управлять тенями. Он известен своим саркастическим чувством юмора.</p>
+    <p><strong>Ранпо Эдогава</strong> — гениальный детектив, который может решать любые загадки благодаря своей способности видеть будущее. Он часто ведет себя как ребенок.</p>
+    </div>
+
+    <div class="Div3">
+    <h2>Эпизоды</h2>
+    <p>Аниме состоит из нескольких сезонов, каждый из которых включает в себя множество эпизодов, в которых развиваются сюжетные линии и раскрываются персонажи. Первый сезон вышел в 2016 году и состоял из 12 эпизодов. Второй сезон вышел в 2019 году и продолжил историю с новыми приключениями и вызовами для героев.</p>
+    </div>
+
+    <div class="Div4">
+    <h2>Галерея</h2>
+    <p>В галерее представлены изображения персонажей, ключевые моменты из аниме и арты, созданные фанатами. Эти изображения помогают лучше понять атмосферу и стиль аниме.</p>
+    <img src="https://avatars.mds.yandex.net/i?id=ccdeefc9682ebd1f29e13927b102401d7a638fda-9181181-images-thumbs&n=13" alt="">
+    <img src="https://avatars.mds.yandex.net/i?id=9833c99702a19a60f9c0d66ff1db142e04bf1e8f-6234058-images-thumbs&n=13" alt="">
+    <img src="https://avatars.mds.yandex.net/i?id=bb2af62d822f344e5356e8eb7da1ec2d91670193-5886424-images-thumbs&n=13" alt="">
+    <img src="https://avatars.mds.yandex.net/i?id=eb6506103c7dae2068a05c564a780d7d-5231590-images-thumbs&n=13" alt="">
+    <img src="https://avatars.mds.yandex.net/i?id=c1b68b3f3fd033da1d400713dbb7e4330d66f0ce-9867831-images-thumbs&n=13" alt="">
+    <img src="https://avatars.mds.yandex.net/i?id=089bc0bcbba98459fd25d1ff277692350cfc7e71-4569110-images-thumbs&n=13" alt="">
+    </div>
+
+    <div class="Div5">
+    <h2>О аниме</h2>
+    <p>Бродячие псы получили признание как в Японии, так и за ее пределами. Аниме было номинировано на различные награды и получило положительные отзывы от критиков и зрителей. Оно выделяется своим уникальным стилем анимации, интересными персонажами и захватывающим сюжетом, который сочетает в себе элементы детектива, экшена и драмы.</p>
+    <p>Манга и аниме также получили признание за свои отсылки к японской литературе и культуре, включая персонажей, основанных на реальных писателях и их произведениях. Это добавляет глубину и интерес к сюжету, позволяя зрителям и читателям лучше понять контекст и мотивацию героев.</p>
+    <p>Бродячие псы продолжают привлекать внимание зрителей и читателей по всему миру, и их популярность только растет. Аниме и манга вдохновили множество фанатов создавать арты, фанфики и другие произведения, что свидетельствует о глубоком влиянии этого произведения на культуру.</p>
+    </div>
+
+    <footer class="footer">
+    <div class="footer-logo">Anime Characters</div>
+    <ul class="footer-links">
+    <li><a href="#">Privacy</a></li>
+    <li><a href="#">Terms</a></li>
+    <li><a href="#">Help</a></li>
+    <li><a href="tel:+998959031124">+998 95 903 11 24</a></li>
+    <li><a href="tel:+998990354887">+998 99 035 48 87</a></li>
+
+    </ul>
+    </footer>
+
+</body>
+</html>
